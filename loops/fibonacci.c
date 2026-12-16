@@ -1,0 +1,23 @@
+#include <stdio.h>
+int main ()
+{
+    int n;
+    int a=1;
+    int b =1;
+    int sum=1;
+    printf ("Enter n : ");
+    scanf ("%d", &n);
+
+    for (int i =1; i<= n-2; i++)
+    {
+        sum = a+b;
+        a=b;
+        b=sum;
+    
+    }
+    
+    printf ("nth fibonacci no. is %d", sum);
+    
+
+    return 0;
+}

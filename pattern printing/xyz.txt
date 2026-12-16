@@ -1,0 +1,2 @@
+Hello, I am learning C Programming.
+I am currently a student of CSE dept. at DTU.
